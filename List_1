@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Table Students </title>
+</head>
+<body>
+    <table id="myTable">
+        <tr>
+            <th>ID</th>
+            <th>Last Name</th>
+            <th>First Name</th>
+            <th>Preffered Email</th>
+            <th>Semester</th>
+            <th>Course</th>
+            <th>Session</th>
+        </tr>
+    </table>
+    <script>
+        const student = [
+            {
+                id: "00000000", first_name: "EDUARDO", last_name: "NARANJO",
+                email: "enaranjorivera@stu.bmcc.cuny.edu", semester: "F25",
+                course: "CIS385", session: "SUN",
+            }
+        ];
+
+        let table = document.getElementById("myTable");
+
+      
+        for (let i = 0; i < srudent.length; i++) {
+            let row = table.insertRow();
+
+           
+            row.insertCell().innerHTML = srudent[i].id;
+            row.insertCell().innerHTML = srudent[i].last_name;
+            row.insertCell().innerHTML = srudent[i].first_name;
+            row.insertCell().innerHTML = srudent[i].email;
+            row.insertCell().innerHTML = srudent[i].semester;
+            row.insertCell().innerHTML = srudent[i].course;
+            row.insertCell().innerHTML = srudent[i].session;
+        }
+    </script>
+</body>
+</html>
